@@ -60,6 +60,7 @@ HyperPaste and HyperText are also on their way to the Mac App Store. Once they a
 
 - HyperPaste: [website](https://aykutern.github.io/HyperPaste/) · [privacy](https://aykutern.github.io/HyperPaste/privacy.html)
 - HyperText: [website](https://aykutern.github.io/HyperText/) · [privacy](https://aykutern.github.io/HyperText/privacy.html)
+- HyperShot: [website](https://aykutern.github.io/HyperShot/) · [privacy](https://aykutern.github.io/HyperShot/privacy.html)
 - Found a problem? [Open an issue](https://github.com/aykutern/Hyper-releases/issues).
 
 ## License
