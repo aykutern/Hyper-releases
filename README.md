@@ -1,14 +1,14 @@
-# HyperPaste and HyperText: downloads
+# HyperPaste, HyperText and HyperShot: downloads
 
 🇬🇧 English &nbsp;·&nbsp; [🇹🇷 Türkçe](README.tr.md)
 
-Windows downloads for two small, free apps. No ads, no account, nothing sent over the internet.
+Downloads for three small, free apps: Windows, and HyperShot for the Mac too. No ads, no account, nothing sent over the internet.
 
 | App | What it does | Microsoft Store | Direct download |
 |---|---|---|---|
 | **HyperPaste** | Clipboard history manager: keeps the text, code, images and files you copy, finds them again, pastes with `Enter` | [Get it from the Store](https://apps.microsoft.com/detail/9P7M4SH63ZFV) | [HyperPaste v2.0.0 (.exe, 191 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hyperpaste-v2.0.0/HyperPaste-v2.0.0-win-x64.exe) |
 | **HyperText** | Pastes as plain text with one shortcut: strips fonts, colours, links and hidden HTML from what you copied | [Get it from the Store](https://apps.microsoft.com/detail/9P511P8WWN4C) | [HyperText v1.0.7 (.exe, 54 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hypertext-v1.0.7/HyperText-v1.0.7-win-x64.exe) |
-| **HyperShot** | Screenshot tool: capture, draw on it, redact what should stay private, copied to the clipboard automatically | Coming soon | Coming soon |
+| **HyperShot** | Screenshot tool: capture, draw on it, redact what should stay private, copied to the clipboard automatically | Coming soon | Mac: [HyperShot v0.1.0 (.zip, 660 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hypershot-v0.1.0/HyperShot-v0.1.0-mac.zip) <br> Windows: coming soon |
 
 All versions are on the [Releases page](https://github.com/aykutern/Hyper-releases/releases).
 
@@ -23,6 +23,7 @@ Use one or the other, not both. If the Store version and the `.exe` of HyperPast
 ## Requirements
 
 - Windows 10 or Windows 11, 64-bit.
+- HyperShot for Mac: macOS 14 Sonoma or later, on Apple silicon or Intel.
 - HyperPaste also needs the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). It is built into Windows 11 and comes with Microsoft Edge on up-to-date Windows 10.
 
 ## About the Windows warning
@@ -37,7 +38,17 @@ Get-FileHash .\HyperPaste-v2.0.0-win-x64.exe -Algorithm SHA256
 
 ## macOS
 
-Both apps are on their way to the Mac App Store. There is no Mac download here.
+**HyperShot** can be downloaded here as a `.zip`. Unzip it and move `HyperShot.app` to the Applications folder.
+
+The Mac version is not yet signed by Apple, so macOS will not open it the first time and says Apple could not verify it. Allow it once:
+
+1. Double-click `HyperShot.app` and close the message with **Done**.
+2. Open **System Settings → Privacy & Security**, scroll down to the message about HyperShot and click **Open Anyway**, then confirm with your password.
+3. On macOS 14 Sonoma you can instead Control-click the app, choose **Open** and confirm.
+
+After that it opens normally. On the first capture macOS asks for the **Screen Recording** permission (System Settings → Privacy & Security → Screen & System Audio Recording): turn it on for HyperShot. The app lives in the menu bar; it has no Dock icon.
+
+HyperPaste and HyperText are on their way to the Mac App Store. There is no Mac download of them here.
 
 ## More
 
