@@ -2,12 +2,12 @@
 
 [🇬🇧 English](README.md) &nbsp;·&nbsp; 🇹🇷 Türkçe
 
-Üç küçük, ücretsiz uygulamanın indirmeleri: Windows için, HyperShot ayrıca Mac için. Reklam yok, hesap gerekmez, internete hiçbir şey gönderilmez.
+Üç küçük, ücretsiz uygulamanın Windows ve Mac indirmeleri. Reklam yok, hesap gerekmez, internete hiçbir şey gönderilmez.
 
 | Uygulama | Ne yapar | Microsoft Store | Windows | Mac |
 |---|---|---|---|---|
-| **HyperPaste** | Pano geçmişi yöneticisi: kopyaladığınız metni, kodu, görseli ve dosyayı saklar, yeniden bulur, `Enter` ile yapıştırır | [Store'dan edinin](https://apps.microsoft.com/detail/9P7M4SH63ZFV) | [HyperPaste v2.0.0 (.exe, 191 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hyperpaste-v2.0.0/HyperPaste-v2.0.0-win-x64.exe) | — |
-| **HyperText** | Tek kısayolla düz metin olarak yapıştırır: kopyaladığınız şeyden yazı tiplerini, renkleri, bağlantıları ve gizli HTML'i sıyırır | [Store'dan edinin](https://apps.microsoft.com/detail/9P511P8WWN4C) | [HyperText v1.0.7 (.exe, 54 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hypertext-v1.0.7/HyperText-v1.0.7-win-x64.exe) | — |
+| **HyperPaste** | Pano geçmişi yöneticisi: kopyaladığınız metni, kodu, görseli ve dosyayı saklar, yeniden bulur, `Enter` ile yapıştırır | [Store'dan edinin](https://apps.microsoft.com/detail/9P7M4SH63ZFV) | [HyperPaste v2.0.0 (.exe, 191 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hyperpaste-v2.0.0/HyperPaste-v2.0.0-win-x64.exe) | [HyperPaste v1.1.0 (.zip, 676 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hyperpaste-mac-v1.1.0/HyperPaste-v1.1.0-mac.zip) |
+| **HyperText** | Tek kısayolla düz metin olarak yapıştırır: kopyaladığınız şeyden yazı tiplerini, renkleri, bağlantıları ve gizli HTML'i sıyırır | [Store'dan edinin](https://apps.microsoft.com/detail/9P511P8WWN4C) | [HyperText v1.0.7 (.exe, 54 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hypertext-v1.0.7/HyperText-v1.0.7-win-x64.exe) | [HyperText v1.0.0 (.zip, 361 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hypertext-mac-v1.0.0/HyperText-v1.0.0-mac.zip) |
 | **HyperShot** | Ekran görüntüsü aracı: çekin, üzerine çizin, gizli kalması gerekeni sansürleyin; görüntü kendiliğinden panoya kopyalanır | Yakında | Yakında | [HyperShot v0.1.0 (.zip, 660 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hypershot-v0.1.0/HyperShot-v0.1.0-mac.zip) |
 
 Bütün sürümler [Releases sayfasında](https://github.com/aykutern/Hyper-releases/releases).
@@ -23,7 +23,7 @@ Doğrudan indirme aynı uygulamanın tek bir `.exe` dosyasıdır: kurulum yok, .
 ## Gereksinimler
 
 - Windows 10 ya da Windows 11, 64 bit.
-- Mac için HyperShot: macOS 14 Sonoma ya da sonrası, Apple çipli ya da Intel.
+- Mac: macOS 13 Ventura ya da sonrası (HyperShot: macOS 14 Sonoma ya da sonrası), Apple çipli ya da Intel.
 - HyperPaste ayrıca [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) ister. Windows 11'de yerleşiktir, güncel Windows 10'da Microsoft Edge ile birlikte gelir.
 
 ## Windows uyarısı hakkında
@@ -38,17 +38,23 @@ Get-FileHash .\HyperPaste-v2.0.0-win-x64.exe -Algorithm SHA256
 
 ## macOS
 
-**HyperShot** buradan `.zip` olarak indirilebilir. Zip'i açın ve `HyperShot.app`'i Uygulamalar klasörüne taşıyın.
+Üç uygulama da buradan `.zip` olarak indirilebilir. Zip'i açın ve uygulamayı Uygulamalar klasörüne taşıyın. Uygulamalar menü çubuğunda durur, Dock'ta simgeleri yoktur.
 
-Mac sürümü henüz Apple tarafından imzalanmadığı için macOS onu ilk seferde açmaz ve Apple'ın doğrulayamadığını söyler. Bir kez izin verin:
+Mac sürümleri henüz Apple tarafından imzalanmadığı için macOS onları ilk seferde açmaz ve Apple'ın uygulamayı doğrulayamadığını söyler. Her uygulamaya bir kez izin verin:
 
-1. `HyperShot.app`'e çift tıklayın ve iletiyi **Bitti** ile kapatın.
-2. **Sistem Ayarları → Gizlilik ve Güvenlik**'i açın, aşağıdaki HyperShot iletisine inin, **Yine de Aç**'a tıklayın ve parolanızla onaylayın.
-3. macOS 14 Sonoma'da bunun yerine uygulamaya Control tuşuyla tıklayıp **Aç**'ı seçip onaylayabilirsiniz.
+1. Uygulamaya çift tıklayın ve iletiyi **Bitti** ile kapatın.
+2. **Sistem Ayarları → Gizlilik ve Güvenlik**'i açın, aşağıdaki uygulama iletisine inin, **Yine de Aç**'a tıklayın ve parolanızla onaylayın.
+3. macOS 13 Ventura ya da 14 Sonoma'da bunun yerine uygulamaya Control tuşuyla tıklayıp **Aç**'ı seçip onaylayabilirsiniz.
 
-Bundan sonra normal açılır. İlk çekimde macOS **Ekran Kaydı** izni ister (Sistem Ayarları → Gizlilik ve Güvenlik → Ekran ve Sistem Sesi Kaydı): HyperShot için açın. Uygulama menü çubuğunda durur, Dock'ta simgesi yoktur.
+Bundan sonra normal açılır. Her uygulama ardından bir izin ister; **Sistem Ayarları → Gizlilik ve Güvenlik**'ten açın:
 
-HyperPaste ve HyperText Mac App Store yolunda. Burada onların Mac indirmesi yok.
+| Uygulama | İzin | Ne için |
+|---|---|---|
+| HyperPaste | Erişilebilirlik | Seçilen kaydı bulunduğunuz uygulamaya yapıştırmak |
+| HyperText | Erişilebilirlik | Kısayolla düz metni yapıştırmak |
+| HyperShot | Ekran ve Sistem Sesi Kaydı | Ekran görüntüsünü almak |
+
+HyperPaste ve HyperText ayrıca Mac App Store yolunda. Oraya geldiklerinde mağaza sürümünü ya da indirmeyi kullanın, ikisini birden değil: iki HyperPaste her şeyi iki kez kaydeder.
 
 ## Daha fazlası
 
