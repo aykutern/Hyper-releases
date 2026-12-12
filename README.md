@@ -8,6 +8,7 @@ Windows downloads for two small, free apps. No ads, no account, nothing sent ove
 |---|---|---|---|
 | **HyperPaste** | Clipboard history manager: keeps the text, code, images and files you copy, finds them again, pastes with `Enter` | [Get it from the Store](https://apps.microsoft.com/detail/9P7M4SH63ZFV) | [HyperPaste v2.0.0 (.exe, 191 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hyperpaste-v2.0.0/HyperPaste-v2.0.0-win-x64.exe) |
 | **HyperText** | Pastes as plain text with one shortcut: strips fonts, colours, links and hidden HTML from what you copied | [Get it from the Store](https://apps.microsoft.com/detail/9P511P8WWN4C) | [HyperText v1.0.7 (.exe, 54 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hypertext-v1.0.7/HyperText-v1.0.7-win-x64.exe) |
+| **HyperShot** | Screenshot tool: capture, draw on it, redact what should stay private, copied to the clipboard automatically | Coming soon | Coming soon |
 
 All versions are on the [Releases page](https://github.com/aykutern/Hyper-releases/releases).
 
