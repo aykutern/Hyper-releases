@@ -18,13 +18,15 @@ All versions are on the [Releases page](https://github.com/aykutern/Hyper-releas
 
 The direct download is the same app as a single `.exe`: nothing to install, no .NET needed, download it and double-click. It does not update itself; come back here for new versions.
 
+HyperShot is not on the Store yet. Its `.exe` installs itself the first time you run it, for your user account and without an administrator prompt; remove it from **Settings → Apps**.
+
 Use one or the other, not both. If the Store version and the `.exe` of HyperPaste run at the same time, both record what you copy and every entry appears twice.
 
 ## Requirements
 
-- Windows 10 or Windows 11, 64-bit.
+- Windows 10 or Windows 11, 64-bit (HyperShot: Windows 10 version 2004 or later).
 - Mac: macOS 13 Ventura or later (HyperShot: macOS 14 Sonoma or later), on Apple silicon or Intel.
-- HyperPaste also needs the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). It is built into Windows 11 and comes with Microsoft Edge on up-to-date Windows 10.
+- HyperPaste and HyperShot also need the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). It is built into Windows 11 and comes with Microsoft Edge on up-to-date Windows 10.
 
 ## About the Windows warning
 

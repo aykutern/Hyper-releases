@@ -18,13 +18,15 @@ Bütün sürümler [Releases sayfasında](https://github.com/aykutern/Hyper-rele
 
 Doğrudan indirme aynı uygulamanın tek bir `.exe` dosyasıdır: kurulum yok, .NET gerekmez, indirip çift tıklamanız yeter. Kendiliğinden güncellenmez; yeni sürümler için buraya bakın.
 
+HyperShot henüz Store'da değil. `.exe` dosyası ilk çalıştırdığınızda, yönetici izni istemeden kullanıcı hesabınıza kendini kurar; **Ayarlar → Uygulamalar**'dan kaldırılır.
+
 İkisinden birini kullanın, ikisini birden değil. HyperPaste'in Store sürümü ile `.exe` sürümü aynı anda çalışırsa ikisi de kopyaladıklarınızı kaydeder ve her kayıt iki kez görünür.
 
 ## Gereksinimler
 
-- Windows 10 ya da Windows 11, 64 bit.
+- Windows 10 ya da Windows 11, 64 bit (HyperShot: Windows 10 sürüm 2004 ve sonrası).
 - Mac: macOS 13 Ventura ya da sonrası (HyperShot: macOS 14 Sonoma ya da sonrası), Apple çipli ya da Intel.
-- HyperPaste ayrıca [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) ister. Windows 11'de yerleşiktir, güncel Windows 10'da Microsoft Edge ile birlikte gelir.
+- HyperPaste ve HyperShot ayrıca [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) ister. Windows 11'de yerleşiktir, güncel Windows 10'da Microsoft Edge ile birlikte gelir.
 
 ## Windows uyarısı hakkında
 
