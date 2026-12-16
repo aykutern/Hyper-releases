@@ -1,14 +1,15 @@
-# HyperPaste, HyperText and HyperShot: downloads
+# HyperPaste, HyperText, HyperShot and HyperNote: downloads
 
 🇬🇧 English &nbsp;·&nbsp; [🇹🇷 Türkçe](README.tr.md)
 
-Downloads for three small, free apps, for Windows and Mac. No ads, no account, nothing sent over the internet.
+Downloads for four small, free apps, for Windows and Mac. No ads. HyperPaste, HyperText and HyperShot need no account and send nothing over the internet; HyperNote keeps your notes on your computer, and its sync between devices is optional, end-to-end encrypted and by invitation for now.
 
 | App | What it does | Microsoft Store | Windows | Mac |
 |---|---|---|---|---|
 | **HyperPaste** | Clipboard history manager: keeps the text, code, images and files you copy, finds them again, pastes with `Enter` | [Get it from the Store](https://apps.microsoft.com/detail/9P7M4SH63ZFV) | [HyperPaste v2.0.0 (.exe, 191 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hyperpaste-v2.0.0/HyperPaste-v2.0.0-win-x64.exe) | [HyperPaste v1.1.0 (.zip, 676 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hyperpaste-mac-v1.1.0/HyperPaste-v1.1.0-mac.zip) |
 | **HyperText** | Pastes as plain text with one shortcut: strips fonts, colours, links and hidden HTML from what you copied | [Get it from the Store](https://apps.microsoft.com/detail/9P511P8WWN4C) | [HyperText v1.0.7 (.exe, 54 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hypertext-v1.0.7/HyperText-v1.0.7-win-x64.exe) | [HyperText v1.0.0 (.zip, 361 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hypertext-mac-v1.0.0/HyperText-v1.0.0-mac.zip) |
 | **HyperShot** | Screenshot tool: capture, draw on it, redact what should stay private, copied to the clipboard automatically | Coming soon | [HyperShot v1.1.0 (.exe, 79 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hypershot-v1.1.0/HyperShot-v1.1.0-win-x64.exe) | [HyperShot v1.1.0 (.zip, 810 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hypershot-v1.1.0/HyperShot-v1.1.0-mac.zip) |
+| **HyperNote** | placeholder | Coming soon | placeholder | Coming soon on the Mac App Store |
 
 All versions are on the [Releases page](https://github.com/aykutern/Hyper-releases/releases).
 
@@ -18,15 +19,15 @@ All versions are on the [Releases page](https://github.com/aykutern/Hyper-releas
 
 The direct download is the same app as a single `.exe`: nothing to install, no .NET needed, download it and double-click. It does not update itself; come back here for new versions.
 
-HyperShot is not on the Store yet. Its `.exe` installs itself the first time you run it, for your user account and without an administrator prompt; remove it from **Settings → Apps**.
+HyperShot and HyperNote are not on the Store yet. Their `.exe` installs itself the first time you run it, for your user account and without an administrator prompt; remove it from **Settings → Apps**.
 
 Use one or the other, not both. If the Store version and the `.exe` of HyperPaste run at the same time, both record what you copy and every entry appears twice.
 
 ## Requirements
 
-- Windows 10 or Windows 11, 64-bit (HyperShot: Windows 10 version 2004 or later).
+- Windows 10 or Windows 11, 64-bit (HyperShot and HyperNote: Windows 10 version 2004 or later).
 - Mac: macOS 13 Ventura or later (HyperShot: macOS 14 Sonoma or later), on Apple silicon or Intel.
-- HyperPaste and HyperShot also need the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). It is built into Windows 11 and comes with Microsoft Edge on up-to-date Windows 10.
+- HyperPaste, HyperShot and HyperNote also need the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). It is built into Windows 11 and comes with Microsoft Edge on up-to-date Windows 10.
 
 ## About the Windows warning
 
@@ -40,7 +41,7 @@ Get-FileHash .\HyperPaste-v2.0.0-win-x64.exe -Algorithm SHA256
 
 ## macOS
 
-All three apps can be downloaded here as a `.zip`. Unzip it and move the app to the Applications folder. They live in the menu bar and have no Dock icon.
+HyperPaste, HyperText and HyperShot can be downloaded here as a `.zip`; HyperNote for Mac and iPhone is coming to the App Store. Unzip it and move the app to the Applications folder. They live in the menu bar and have no Dock icon.
 
 The Mac versions are not yet signed by Apple, so macOS will not open them the first time and says Apple could not verify the app. Allow each app once:
 
