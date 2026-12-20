@@ -61,9 +61,9 @@ HyperPaste ve HyperText ayrıca Mac App Store yolunda. Oraya geldiklerinde mağa
 
 ## Daha fazlası
 
-- HyperPaste: [web sitesi](https://aykutern.github.io/HyperPaste/) · [gizlilik](https://aykutern.github.io/HyperPaste/privacy.html)
-- HyperText: [web sitesi](https://aykutern.github.io/HyperText/) · [gizlilik](https://aykutern.github.io/HyperText/privacy.html)
-- HyperShot: [web sitesi](https://aykutern.github.io/HyperShot/) · [gizlilik](https://aykutern.github.io/HyperShot/privacy.html)
+- HyperPaste: [web sitesi](https://aykutern.github.io/HyperPaste/) · [gizlilik](https://magaza.yapimetrik.com/hyperpaste/gizlilik)
+- HyperText: [web sitesi](https://aykutern.github.io/HyperText/) · [gizlilik](https://magaza.yapimetrik.com/hypertext/gizlilik)
+- HyperShot: [web sitesi](https://aykutern.github.io/HyperShot/) · [gizlilik](https://magaza.yapimetrik.com/hypershot/gizlilik)
 - Bir sorun mu buldunuz? [Kayıt açın](https://github.com/aykutern/Hyper-releases/issues).
 
 ## Lisans
