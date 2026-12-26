@@ -1,15 +1,14 @@
-# HyperPaste, HyperText, HyperShot ve HyperNote: indirmeler
+# HyperPaste, HyperText ve HyperShot: indirmeler
 
 [🇬🇧 English](README.md) &nbsp;·&nbsp; 🇹🇷 Türkçe
 
-Dört küçük, ücretsiz uygulamanın Windows ve Mac indirmeleri. Reklam yok. HyperPaste, HyperText ve HyperShot hesap istemez, internete hiçbir şey göndermez; HyperNote notlarınızı bilgisayarınızda tutar, cihazlar arası eşitlemesi isteğe bağlıdır, uçtan uca şifrelidir ve şimdilik davetle açılır.
+Üç küçük, ücretsiz uygulamanın Windows ve Mac indirmeleri. Reklam yok, hesap istemez, internete hiçbir şey göndermez.
 
 | Uygulama | Ne yapar | Microsoft Store | Windows | Mac |
 |---|---|---|---|---|
 | **HyperPaste** | Pano geçmişi yöneticisi: kopyaladığınız metni, kodu, görseli ve dosyayı saklar, yeniden bulur, `Enter` ile yapıştırır | [Store'dan edinin](https://apps.microsoft.com/detail/9P7M4SH63ZFV) | [HyperPaste v2.0.0 (.exe, 191 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hyperpaste-v2.0.0/HyperPaste-v2.0.0-win-x64.exe) | [HyperPaste v1.1.0 (.zip, 676 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hyperpaste-mac-v1.1.0/HyperPaste-v1.1.0-mac.zip) |
 | **HyperText** | Tek kısayolla düz metin olarak yapıştırır: kopyaladığınız şeyden yazı tiplerini, renkleri, bağlantıları ve gizli HTML'i sıyırır | [Store'dan edinin](https://apps.microsoft.com/detail/9P511P8WWN4C) | [HyperText v1.0.7 (.exe, 54 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hypertext-v1.0.7/HyperText-v1.0.7-win-x64.exe) | [HyperText v1.0.0 (.zip, 361 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hypertext-mac-v1.0.0/HyperText-v1.0.0-mac.zip) |
 | **HyperShot** | Ekran görüntüsü aracı: çekin, üzerine çizin, gizli kalması gerekeni sansürleyin; görüntü kendiliğinden panoya kopyalanır | Yakında | [HyperShot v1.2.0 (.exe, 79 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hypershot-v1.2.0/HyperShot-v1.2.0-win-x64.exe) | [HyperShot v1.1.0 (.zip, 810 KB)](https://github.com/aykutern/Hyper-releases/releases/download/hypershot-v1.1.0/HyperShot-v1.1.0-mac.zip) |
-| **HyperNote** | Defterli, tablolu, yapılacak listeli ve çizimli notlar; Mac ve iPhone ile isteğe bağlı uçtan uca şifreli eşitleme (şimdilik davetle) | Yakında | [HyperNote v1.0.13 (.exe, 84 MB)](https://github.com/aykutern/Hyper-releases/releases/download/hypernote-v1.0.13/HyperNote-v1.0.13-win-x64.exe) | Yakında Mac App Store'da |
 
 Bütün sürümler [Releases sayfasında](https://github.com/aykutern/Hyper-releases/releases).
 
@@ -19,15 +18,15 @@ Bütün sürümler [Releases sayfasında](https://github.com/aykutern/Hyper-rele
 
 Doğrudan indirme aynı uygulamanın tek bir `.exe` dosyasıdır: kurulum yok, .NET gerekmez, indirip çift tıklamanız yeter. Kendiliğinden güncellenmez; yeni sürümler için buraya bakın.
 
-HyperShot ve HyperNote henüz Store'da değil. `.exe` dosyaları ilk çalıştırdığınızda, yönetici izni istemeden kullanıcı hesabınıza kendini kurar; **Ayarlar → Uygulamalar**'dan kaldırılır.
+HyperShot henüz Store'da değil. `.exe` dosyası ilk çalıştırdığınızda, yönetici izni istemeden kullanıcı hesabınıza kendini kurar; **Ayarlar → Uygulamalar**'dan kaldırılır.
 
 İkisinden birini kullanın, ikisini birden değil. HyperPaste'in Store sürümü ile `.exe` sürümü aynı anda çalışırsa ikisi de kopyaladıklarınızı kaydeder ve her kayıt iki kez görünür.
 
 ## Gereksinimler
 
-- Windows 10 ya da Windows 11, 64 bit (HyperShot ve HyperNote: Windows 10 sürüm 2004 ve sonrası).
+- Windows 10 ya da Windows 11, 64 bit (HyperShot: Windows 10 sürüm 2004 ve sonrası).
 - Mac: macOS 13 Ventura ya da sonrası (HyperShot: macOS 14 Sonoma ya da sonrası), Apple çipli ya da Intel.
-- HyperPaste, HyperShot ve HyperNote ayrıca [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) ister. Windows 11'de yerleşiktir, güncel Windows 10'da Microsoft Edge ile birlikte gelir.
+- HyperPaste ve HyperShot ayrıca [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) ister. Windows 11'de yerleşiktir, güncel Windows 10'da Microsoft Edge ile birlikte gelir.
 
 ## Windows uyarısı hakkında
 
@@ -41,7 +40,7 @@ Get-FileHash .\HyperPaste-v2.0.0-win-x64.exe -Algorithm SHA256
 
 ## macOS
 
-HyperPaste, HyperText ve HyperShot buradan `.zip` olarak indirilebilir; HyperNote'un Mac ve iPhone sürümü App Store'a geliyor. Zip'i açın ve uygulamayı Uygulamalar klasörüne taşıyın. Uygulamalar menü çubuğunda durur, Dock'ta simgeleri yoktur.
+HyperPaste, HyperText ve HyperShot buradan `.zip` olarak indirilebilir. Zip'i açın ve uygulamayı Uygulamalar klasörüne taşıyın. Uygulamalar menü çubuğunda durur, Dock'ta simgeleri yoktur.
 
 Mac sürümleri henüz Apple tarafından imzalanmadığı için macOS onları ilk seferde açmaz ve Apple'ın uygulamayı doğrulayamadığını söyler. Her uygulamaya bir kez izin verin:
 
