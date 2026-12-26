@@ -18,7 +18,7 @@ All versions are on the [Releases page](https://github.com/aykutern/Hyper-releas
 
 The direct download is the same app as a single `.exe`: nothing to install, no .NET needed, download it and double-click. It does not update itself; come back here for new versions.
 
-HyperShot is not on the Store yet. Its `.exe` installs itself the first time you run it, for your user account and without an administrator prompt; remove it from **Settings → Apps**.
+The `.exe` of HyperShot installs itself the first time you run it, for your user account and without an administrator prompt; remove it from **Settings → Apps**.
 
 Use one or the other, not both. If the Store version and the `.exe` of HyperPaste run at the same time, both record what you copy and every entry appears twice.
 

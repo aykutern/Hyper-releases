@@ -18,7 +18,7 @@ Bütün sürümler [Releases sayfasında](https://github.com/aykutern/Hyper-rele
 
 Doğrudan indirme aynı uygulamanın tek bir `.exe` dosyasıdır: kurulum yok, .NET gerekmez, indirip çift tıklamanız yeter. Kendiliğinden güncellenmez; yeni sürümler için buraya bakın.
 
-HyperShot henüz Store'da değil. `.exe` dosyası ilk çalıştırdığınızda, yönetici izni istemeden kullanıcı hesabınıza kendini kurar; **Ayarlar → Uygulamalar**'dan kaldırılır.
+HyperShot'ın `.exe` dosyası ilk çalıştırdığınızda, yönetici izni istemeden kullanıcı hesabınıza kendini kurar; **Ayarlar → Uygulamalar**'dan kaldırılır.
 
 İkisinden birini kullanın, ikisini birden değil. HyperPaste'in Store sürümü ile `.exe` sürümü aynı anda çalışırsa ikisi de kopyaladıklarınızı kaydeder ve her kayıt iki kez görünür.
 
